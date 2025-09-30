@@ -6,6 +6,7 @@ using WebApi.Middlewares;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
+
 builder.Services.AddCustomContext(builder.Configuration);
 builder.Services.AddCustomSwagger();
 builder.Services.AddCustomIdentity();        

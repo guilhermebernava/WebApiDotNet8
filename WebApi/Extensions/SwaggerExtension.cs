@@ -14,7 +14,6 @@ public static class SwaggerExtension
                 Version = "v1"
             });
 
-            // Configuração para JWT aparecer no Swagger
             c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
             {
                 Name = "Authorization",
